@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "question": "You need to create a visual that displays the running total of sales by month. Which DAX function should you use to calculate the running total over time?",
+    "options": [
+      "CALCULATE(SUM(Sales[Amount]), DATESYTD(Date[Date]))",
+      "TOTALYTD(SUM(Sales[Amount]), Date[Date])",
+      "SUMX(Sales, Sales[Amount])",
+      "Both A and B can be used"
+    ],
+    "correct_index": 3,
+    "explanation": "Both CALCULATE with DATESYTD and TOTALYTD are valid DAX approaches to calculate a running total over a year-to-date period."
+  },
+  {
+    "id": 2,
+    "question": "You are importing a large dataset into Power BI Desktop. You want to ensure the report refreshes as fast as possible and minimize the model size. Which data storage mode should you use?",
+    "options": [
+      "DirectQuery",
+      "Import",
+      "Dual",
+      "Live Connection"
+    ],
+    "correct_index": 1,
+    "explanation": "Import mode caches data in memory, providing the fastest query performance and allowing full Power BI feature support, though model size is affected. However, it provides the fastest report interactions vs DirectQuery."
+  },
+  {
+    "id": 3,
+    "question": "In Power Query Editor, you want to combine two queries by adding the rows of one query to the bottom of the other query. Which feature should you use?",
+    "options": [
+      "Merge Queries",
+      "Append Queries",
+      "Combine Files",
+      "Group By"
+    ],
+    "correct_index": 1,
+    "explanation": "Append Queries is used to combine queries by adding rows from one query to another (similar to SQL UNION)."
+  },
+  {
+    "id": 4,
+    "question": "You need to share a Power BI report with external users who do not have Power BI Pro licenses. Your organization uses Power BI Premium. Which of the following allows these users to view the report?",
+    "options": [
+      "Publish to Web",
+      "Export to PDF",
+      "App Workspace backed by Premium Capacity",
+      "Share Point embed"
+    ],
+    "correct_index": 2,
+    "explanation": "If an App Workspace is backed by Premium Capacity, free users (even external guest users if configured) can view the content without a Pro license."
+  },
+  {
+    "id": 5,
+    "question": "Which visual is best suited for showing the relationship between two numerical values?",
+    "options": [
+      "Line chart",
+      "Scatter chart",
+      "Pie chart",
+      "Matrix"
+    ],
+    "correct_index": 1,
+    "explanation": "A scatter chart is ideal for displaying the correlation or relationship between two numeric variables."
+  }
+]
